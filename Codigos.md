@@ -20,6 +20,7 @@ void main() {
 ```
 
 ## 2.Carregamento de Dados Locais
+```dart 
 class _MainAppState extends State<MainApp> {
   List inicio = [];
 
@@ -35,10 +36,12 @@ class _MainAppState extends State<MainApp> {
       inicio = json.decode(dados);
     });
   }
-} ```dart
+} 
+```
 
 
 ## 3.Construção Dinâmica de Cartões
+```dart
 ...inicio.asMap().entries.map((item) {
   int index = item.key;
   var dados = item.value;
@@ -55,18 +58,21 @@ class _MainAppState extends State<MainApp> {
       child: Text(dados["titulo"]),
     ),
   );
-}),```
-
+}),
+```
 
 ## 4.Navegação por Páginas
+```dart
 Navigator.push(
   context,
   MaterialPageRoute(
     builder: (context) => const PersonagensPage(),
   ),
-);```
+);
+```
 
 ## 5.Barra de Navegação Inferior
+```dart
 BottomNavigationBar(
   backgroundColor: const Color(0xFF25492D),
   selectedItemColor: const Color(0xFFFFCB68),
@@ -80,3 +86,4 @@ BottomNavigationBar(
     BottomNavigationBarItem(icon: Icon(Icons.more_horiz), label: "Athenovie"),
   ],
 );
+```
