@@ -12,7 +12,7 @@ Bem-vindo à documentação oficial do aplicativo **Bico de Tucano Companion**, 
 * [[Fases, Países e Receitas|Fases-e-Receitas]]
 * [[Mecanicas do Jogo|Mecanicas]]
 * [[Sobre a Athenovie|Athenovie]]
-* [[Documentação de Código|Codigos]] *(Em breve)*
+* [[Documentação de Código|Codigos]]
 
 ---
 
