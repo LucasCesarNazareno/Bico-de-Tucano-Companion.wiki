@@ -1,4 +1,4 @@
-#  Fases, Países e Receitas
+# 🌍 Fases, Países e Receitas
 
 O jogo divide-se em 5 fases internacionais, cada uma ambientada em um país com sua respectiva trilha sonora, exploração de cenários e desafios culinários:
 
@@ -36,6 +36,7 @@ O jogo divide-se em 5 fases internacionais, cada uma ambientada em um país com 
 
 ---
 
-### 5. Marrocos — Prato Autoral
-* **Ambientação:** Encontro com Hassan e criação do prato final em homenagem ao Vô Tito.
-* **Receita:** *Prato autoral / Em desenvolvimento.*
+### 5. Marrocos — Zaalouk
+* **Ambientação:** Reencontro com o velho amigo Hassan no Marrocos e criação de uma receita típica adaptada para homenagear o Vô Tito.
+* **Receita:** **Zaalouk (Salada de Berinjela Marroquina)**
+  * *Ingredientes Principais:* Berinjelas assadas ou cozidas, tomates picados, alho, azeite de oliva, cominho, páprica defumada, coentro fresco e suco de limão ou vinagre.
