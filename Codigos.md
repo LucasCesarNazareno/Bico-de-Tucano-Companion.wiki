@@ -16,7 +16,7 @@ void main() {
       home: MainApp(),
     ),
   );
-}
+}```
 
 
 ## 2.Carregamento de Dados Locais
@@ -35,7 +35,7 @@ class _MainAppState extends State<MainApp> {
       inicio = json.decode(dados);
     });
   }
-}
+}```
 
 
 ## 3.Construção Dinâmica de Cartões
@@ -55,7 +55,7 @@ class _MainAppState extends State<MainApp> {
       child: Text(dados["titulo"]),
     ),
   );
-}),
+}),```
 
 
 ## 4.Navegação por Páginas
@@ -64,7 +64,7 @@ Navigator.push(
   MaterialPageRoute(
     builder: (context) => const PersonagensPage(),
   ),
-);
+);```
 
 ## 5.Barra de Navegação Inferior
 BottomNavigationBar(
