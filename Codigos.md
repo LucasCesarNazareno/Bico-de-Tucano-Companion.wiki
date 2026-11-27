@@ -18,6 +18,7 @@ void main() {
   );
 }
 
+
 ## 2.Carregamento de Dados Locais
 class _MainAppState extends State<MainApp> {
   List inicio = [];
@@ -35,6 +36,7 @@ class _MainAppState extends State<MainApp> {
     });
   }
 }
+
 
 ## 3.Construção Dinâmica de Cartões
 ...inicio.asMap().entries.map((item) {
@@ -54,6 +56,7 @@ class _MainAppState extends State<MainApp> {
     ),
   );
 }),
+
 
 ## 4.Navegação por Páginas
 Navigator.push(
