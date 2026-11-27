@@ -16,7 +16,7 @@ void main() {
       home: MainApp(),
     ),
   );
-}```
+} ```
 
 
 ## 2.Carregamento de Dados Locais
