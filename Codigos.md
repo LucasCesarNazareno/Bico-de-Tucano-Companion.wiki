@@ -16,7 +16,7 @@ void main() {
       home: MainApp(),
     ),
   );
-} ```dart
+}
 
 
 ## 2.Carregamento de Dados Locais
