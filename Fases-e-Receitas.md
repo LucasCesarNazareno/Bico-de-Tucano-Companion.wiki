@@ -39,4 +39,4 @@ O jogo divide-se em 5 fases internacionais, cada uma ambientada em um país com 
 ### 5. Marrocos — Zaalouk
 * **Ambientação:** Reencontro com o velho amigo Hassan no Marrocos e criação de uma receita típica adaptada para homenagear o Vô Tito.
 * **Receita:** **Zaalouk (Salada de Berinjela Marroquina)**
-  * *Ingredientes Principais:* Berinjelas assadas ou cozidas, tomates picados, alho, azeite de oliva, cominho, páprica defumada, coentro fresco e suco de limão ou vinagre.
+  * *Ingredientes Principais:* Berinjelas assadas ou cozidas, tomates picados, alho, azeite de oliva, cominho e coentro.
