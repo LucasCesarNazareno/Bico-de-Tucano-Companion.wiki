@@ -16,7 +16,7 @@ void main() {
       home: MainApp(),
     ),
   );
-} ```
+} ```dart
 
 
 ## 2.Carregamento de Dados Locais
@@ -35,7 +35,7 @@ class _MainAppState extends State<MainApp> {
       inicio = json.decode(dados);
     });
   }
-}```
+} ```dart
 
 
 ## 3.Construção Dinâmica de Cartões
